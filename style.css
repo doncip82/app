@@ -518,6 +518,10 @@ p, ul { margin: 0; }
 .pagina .bordo-lilla { border-left-color: var(--lilla); }
 .pagina-app .in-breve { margin-top: 24px; }
 .pagina-app ul + p, .pagina-app p + ul { margin-top: 12px; }
+/* La guida di un'app per il prof, con le fotografie delle schermate (Geografia Amica, dal 2026-12-17) */
+.pagina-guida figure { margin: 24px 0 8px; }
+.pagina-guida figure img { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--fascia-scura); }
+.pagina-guida figcaption { margin-top: 8px; font-size: 16px; line-height: 1.45; color: var(--muted); }
 .pagina .indice-domande { display: grid; gap: 2px; padding: 0; list-style: none; }
 .pagina .indice-domande li + li { margin-top: 0; }
 .indice-domande a { display: block; padding: 8px 0; font: 800 17px/1.35 var(--titoli); }
