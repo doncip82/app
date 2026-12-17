@@ -512,6 +512,9 @@ p, ul { margin: 0; }
 .pagina-app h1 { margin-top: 16px; }
 .pagina-app h3 { margin: 32px 0 8px; font-size: 22px; line-height: 1.25; scroll-margin-top: 16px; }
 .pagina-app h2 { scroll-margin-top: 16px; }
+.pagina .bordo-verde { border-left-color: var(--verde); }
+.pagina .bordo-azzurro { border-left-color: var(--azzurro); }
+.pagina .bordo-arancione { border-left-color: var(--arancione); }
 .pagina .bordo-lilla { border-left-color: var(--lilla); }
 .pagina-app .in-breve { margin-top: 24px; }
 .pagina-app ul + p, .pagina-app p + ul { margin-top: 12px; }
